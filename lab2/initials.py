@@ -1,0 +1,61 @@
+#Aarush Pathuri 9-11-2025
+
+import turtle
+
+t = turtle.Turtle()
+t.pensize(5)
+
+t.fillcolor("yellow")
+t.begin_fill()
+
+t.right(60)
+t.forward(100)
+t.back(100)
+t.left(-60)
+t.forward(100)
+t.right(-120)
+t.forward(20)
+t.left(60)
+t.forward(60)
+t.right(120)
+t.forward(60)
+t.left(60)
+t.forward(20)
+
+t.end_fill()
+
+t.back(20)
+t.left(120)
+t.forward(30)
+t.left(60)
+t.forward(30)
+t.penup()
+
+#P
+t.fillcolor("red")
+t.goto(150, 0)
+t.pendown()
+t.begin_fill()
+t.setheading(90)
+t.forward(100)
+t.right(90)
+t.forward(50)
+t.right(90)
+t.forward(50)
+t.right(90)
+t.forward(50)
+t.penup()
+t.goto(150, 0)
+t.pendown()
+t.forward(20)
+t.right(90)
+t.forward(120)
+t.right(90)
+t.forward(90)
+t.right(90)
+t.forward(85)
+t.right(90)
+t.forward(70)
+t.end_fill()
+
+turtle.done()
